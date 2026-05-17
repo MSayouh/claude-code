@@ -5,7 +5,7 @@ cssclass: dashboard
 
 # MSayouh — Command Center
 
-> *"Code is read more than it's written. Think before you type."*
+> *"The only way to learn is to build. Not use — build."* — Karpathy
 
 ---
 
@@ -33,6 +33,7 @@ cssclass: dashboard
 | Area | Last Visited |
 |------|-------------|
 | [[300 - Areas/AI & Claude Development/MOC - Claude Development|🤖 AI & Claude Development]] | — |
+| [[300 - Areas/Neural Networks (Karpathy BPC)/MOC - Karpathy BPC|🧠 Neural Networks (Karpathy BPC)]] | — |
 | [[300 - Areas/Software Engineering/MOC - Engineering|⚙️ Software Engineering]] | — |
 | [[300 - Areas/Security & DevSecOps/MOC - Security|🔐 Security & DevSecOps]] | — |
 | [[300 - Areas/GitHub & Git/MOC - GitHub|🐙 GitHub & Git]] | — |
@@ -58,6 +59,14 @@ cssclass: dashboard
 - [[300 - Areas/Security & DevSecOps/Security Best Practices|Security Best Practices]]
 - [[300 - Areas/Security & DevSecOps/OWASP Top 10|OWASP Top 10]]
 
+### 🧠 Neural Networks (Karpathy BPC)
+- [[300 - Areas/Neural Networks (Karpathy BPC)/Micrograd — Autograd From Scratch|Micrograd: Autograd From Scratch]]
+- [[300 - Areas/Neural Networks (Karpathy BPC)/Backpropagation Deep Dive|Backpropagation Deep Dive]]
+- [[300 - Areas/Neural Networks (Karpathy BPC)/Attention and Transformers|Attention & Transformers]]
+- [[300 - Areas/Neural Networks (Karpathy BPC)/nanoGPT — GPT From Scratch|nanoGPT: GPT From Scratch]]
+- [[300 - Areas/Neural Networks (Karpathy BPC)/Karpathy's Heuristics|Karpathy's Heuristics]]
+- [[300 - Areas/Neural Networks (Karpathy BPC)/Exercises/BPC Master Exercise List|BPC Exercise List (57 exercises)]]
+
 ### 📚 Resources
 - [[400 - Resources/Code Snippets/TypeScript Snippets|TypeScript Snippets]]
 - [[400 - Resources/Code Snippets/Python Snippets|Python Snippets]]
@@ -73,6 +82,8 @@ cssclass: dashboard
  [ ] Master the Agent SDK end-to-end
  [ ] Contribute to anthropics/claude-code upstream
  [ ] Build a personal automation pipeline with hooks
+ [ ] Complete BPC Level 1–2 exercises (micrograd + MLP)
+ [ ] Train character-level nanoGPT on Shakespeare
 ```
 
 → [[300 - Areas/Growth & Learning/Goals 2026|Full Goals & Vision]]
@@ -84,4 +95,4 @@ cssclass: dashboard
 
 ---
 
-*Vault created May 17, 2026 · Built for MSayouh · v1.0*
+*Vault created May 17, 2026 · Built for MSayouh · v2.0 — Karpathy BPC edition*
