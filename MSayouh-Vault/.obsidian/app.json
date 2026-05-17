@@ -1,0 +1,14 @@
+{
+  "useMarkdownLinks": false,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "001 - Inbox",
+  "attachmentFolderPath": "_Assets",
+  "defaultViewMode": "preview",
+  "vimMode": false,
+  "showLineNumber": true,
+  "spellcheck": true,
+  "strictLineBreaks": false,
+  "readableLineLength": true,
+  "foldIndent": true,
+  "showFrontmatter": false
+}
